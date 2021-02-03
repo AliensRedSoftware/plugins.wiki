@@ -1,11 +1,10 @@
 <h3>Стандартный плагин для разработки сайта</h3>
-<p>setTitle("Название сайта");    -Устанавливает загаловок
-style("backgorund:black;"); -Добавление css style
-js("alert('test');");          -Добавление js скрипта
-utf8();                        -Установка utf8 кодировка
-description('Описание сайта'); -Установка описание сайта
-tag('anime,html,code');        -Установка тегов сайта
-script('alert("test");');      -Выполняет js код
-path("page");                  -Возвращает путь к libphp
-getrand(array);                -Возвращает рандомный массив
-</p>
+<p>setTitle("Название сайта");    -Устанавливает загаловок</p>
+<p>style("backgorund:black;"); -Добавление css style</p>
+<p>js("alert('test');");          -Добавление js скрипта</p>
+<p>utf8();                        -Установка utf8 кодировка</p>
+<p>description('Описание сайта'); -Установка описание сайта</p>
+<p>tag('anime,html,code');        -Установка тегов сайта</p>
+<p>script('alert("test");');      -Выполняет js код</p>
+<p>path("page");                  -Возвращает путь к libphp</p>
+<p>getrand(array);                -Возвращает рандомный массив</p>
