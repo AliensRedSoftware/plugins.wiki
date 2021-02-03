@@ -1,1 +1,1 @@
-Welcome to the plugins wiki!
+Стандартный плагин для разработки сайта
